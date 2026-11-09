@@ -8,7 +8,7 @@
 # https://stackoverflow.com/questions/78994709/how-to-get-the-current-wi-fi-ssid-in-swift-on-macos
 # INFO="$(ipconfig getsummary "$(networksetup -listallhardwareports | awk '/Wi-Fi|AirPort/{getline; print $NF}')" | grep '  SSID : ' | awk -F ': ' '{print $2}')"
 # INFO="$(system_profiler SPAirPortDataType | awk '/Current Network/ {getline;$1=$1; gsub(":",""); print;exit}')"
-INFO="$(ipconfig getsummary en0 | grep ' SSID' | awk '{print $3}')"
+INFO="$(ipconfig getsummary en0 | grep ' SSID' | awk '{$1=""; $2=""; print $0}' | xargs)"
 
 
 if [ "$SENDER" = "wifi_change" ]; then

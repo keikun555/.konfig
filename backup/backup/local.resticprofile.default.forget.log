@@ -1,0 +1,634 @@
+2026/09/27 02:00:05 profile 'default': initializing repository (if not existing)
+2026/09/27 02:00:05 command environment: reusing previous
+2026/09/27 02:00:05 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/09/27 02:00:06 profile 'default': starting 'forget'
+2026/09/27 02:00:06 command environment: reusing previous
+2026/09/27 02:00:06 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 18 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest weekly snapshot   /Users/kei  132.735 GiB
+                                                       oldest monthly snapshot
+9ed406b8  2026-08-23 00:00:01  keios                   weekly snapshot          /Users/kei  133.324 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   weekly snapshot          /Users/kei  133.429 GiB
+                                                       monthly snapshot
+31612c12  2026-09-06 00:00:06  keios                   weekly snapshot          /Users/kei  133.631 GiB
+3bb08610  2026-09-13 00:00:02  keios                   daily snapshot           /Users/kei  139.089 GiB
+                                                       weekly snapshot
+5a1c607b  2026-09-14 00:00:02  keios                   daily snapshot           /Users/kei  139.090 GiB
+3ce39aed  2026-09-15 00:00:05  keios                   daily snapshot           /Users/kei  139.117 GiB
+0fb69599  2026-09-16 00:00:00  keios                   daily snapshot           /Users/kei  139.117 GiB
+5cbceae4  2026-09-17 00:00:01  keios                   daily snapshot           /Users/kei  139.143 GiB
+8d97f216  2026-09-18 00:00:04  keios                   daily snapshot           /Users/kei  139.142 GiB
+400e35fa  2026-09-19 00:00:01  keios                   daily snapshot           /Users/kei  139.157 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   daily snapshot           /Users/kei  139.164 GiB
+                                                       weekly snapshot
+f2d0ead2  2026-09-22 00:00:01  keios                   daily snapshot           /Users/kei  138.835 GiB
+7d7863dc  2026-09-23 00:00:01  keios                   daily snapshot           /Users/kei  138.872 GiB
+95f611e1  2026-09-24 00:00:01  keios                   daily snapshot           /Users/kei  139.090 GiB
+5c260fe3  2026-09-25 00:00:01  keios                   daily snapshot           /Users/kei  139.258 GiB
+21f2470a  2026-09-26 00:00:05  keios                   daily snapshot           /Users/kei  139.488 GiB
+38151ab8  2026-09-27 00:00:01  keios                   daily snapshot           /Users/kei  139.492 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+18 snapshots
+
+remove 6 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+5f78e788  2026-09-07 00:00:02  keios                   /Users/kei  133.653 GiB
+12db73e1  2026-09-08 00:00:01  keios                   /Users/kei  134.056 GiB
+cdf95a3b  2026-09-09 00:00:03  keios                   /Users/kei  136.807 GiB
+269d0593  2026-09-10 00:00:06  keios                   /Users/kei  136.858 GiB
+5a518102  2026-09-11 00:00:03  keios                   /Users/kei  136.874 GiB
+c99eb22b  2026-09-12 00:00:01  keios                   /Users/kei  139.070 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+6 snapshots
+
+[0:00] 100.00%  6 / 6 files deleted
+6 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 18 snapshots
+[0:03] 100.00%  18 / 18 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  5631 / 5631 packs processed
+
+used:             964984 blobs / 88.687 GiB
+unused:            39999 blobs / 3.055 GiB
+total:           1004983 blobs / 91.742 GiB
+unused size: 3.33% of total size
+
+to repack:         64613 blobs / 123.136 MiB
+this removes:        824 blobs / 1.413 MiB
+to delete:             0 blobs / 0 B
+total prune:         824 blobs / 1.413 MiB
+remaining:       1004159 blobs / 91.741 GiB
+unused size after prune: 3.054 GiB (3.33% of remaining size)
+
+totally used packs:       5269
+partly used packs:         362
+unused packs:                0
+
+to keep:            5613 packs
+to repack:            18 packs
+to delete:             0 packs
+repacking packs
+[0:02] 100.00%  18 / 18 packs repacked
+rebuilding index
+[0:00] 100.00%  28 / 28 indexes processed
+[0:00] 100.00%  10 / 10 old indexes deleted
+removing 18 old packs
+[0:00] 100.00%  18 / 18 files deleted
+done
+2026/09/27 02:00:15 profile 'default': finished 'forget'
+2026/10/04 02:00:06 profile 'default': initializing repository (if not existing)
+2026/10/04 02:00:06 command environment: reusing previous
+2026/10/04 02:00:06 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/10/04 02:00:06 profile 'default': starting 'forget'
+2026/10/04 02:00:06 command environment: reusing previous
+2026/10/04 02:00:06 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 19 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest weekly snapshot   /Users/kei  132.735 GiB
+                                                       oldest monthly snapshot
+9ed406b8  2026-08-23 00:00:01  keios                   weekly snapshot          /Users/kei  133.324 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   weekly snapshot          /Users/kei  133.429 GiB
+                                                       monthly snapshot
+31612c12  2026-09-06 00:00:06  keios                   weekly snapshot          /Users/kei  133.631 GiB
+3bb08610  2026-09-13 00:00:02  keios                   weekly snapshot          /Users/kei  139.089 GiB
+400e35fa  2026-09-19 00:00:01  keios                   daily snapshot           /Users/kei  139.157 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   daily snapshot           /Users/kei  139.164 GiB
+                                                       weekly snapshot
+f2d0ead2  2026-09-22 00:00:01  keios                   daily snapshot           /Users/kei  138.835 GiB
+7d7863dc  2026-09-23 00:00:01  keios                   daily snapshot           /Users/kei  138.872 GiB
+95f611e1  2026-09-24 00:00:01  keios                   daily snapshot           /Users/kei  139.090 GiB
+5c260fe3  2026-09-25 00:00:01  keios                   daily snapshot           /Users/kei  139.258 GiB
+21f2470a  2026-09-26 00:00:05  keios                   daily snapshot           /Users/kei  139.488 GiB
+38151ab8  2026-09-27 00:00:01  keios                   daily snapshot           /Users/kei  139.492 GiB
+                                                       weekly snapshot
+80513517  2026-09-28 00:00:01  keios                   daily snapshot           /Users/kei  140.822 GiB
+4ec5f143  2026-09-29 00:00:05  keios                   daily snapshot           /Users/kei  141.090 GiB
+785c1e15  2026-09-30 00:00:02  keios                   daily snapshot           /Users/kei  140.258 GiB
+                                                       monthly snapshot
+51090113  2026-10-01 00:00:01  keios                   daily snapshot           /Users/kei  140.570 GiB
+5a477f35  2026-10-02 00:00:01  keios                   daily snapshot           /Users/kei  140.627 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   daily snapshot           /Users/kei  141.389 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+19 snapshots
+
+remove 5 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+5a1c607b  2026-09-14 00:00:02  keios                   /Users/kei  139.090 GiB
+3ce39aed  2026-09-15 00:00:05  keios                   /Users/kei  139.117 GiB
+0fb69599  2026-09-16 00:00:00  keios                   /Users/kei  139.117 GiB
+5cbceae4  2026-09-17 00:00:01  keios                   /Users/kei  139.143 GiB
+8d97f216  2026-09-18 00:00:04  keios                   /Users/kei  139.142 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+5 snapshots
+
+[0:00] 100.00%  5 / 5 files deleted
+5 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 19 snapshots
+[0:03] 100.00%  19 / 19 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  5756 / 5756 packs processed
+
+used:            1011845 blobs / 90.668 GiB
+unused:            40191 blobs / 3.090 GiB
+total:           1052036 blobs / 93.758 GiB
+unused size: 3.30% of total size
+
+to repack:         82397 blobs / 109.080 MiB
+this removes:        501 blobs / 1.779 MiB
+to delete:             0 blobs / 0 B
+total prune:         501 blobs / 1.779 MiB
+remaining:       1051535 blobs / 93.756 GiB
+unused size after prune: 3.089 GiB (3.29% of remaining size)
+
+totally used packs:       5383
+partly used packs:         373
+unused packs:                0
+
+to keep:            5740 packs
+to repack:            16 packs
+to delete:             0 packs
+repacking packs
+[0:03] 100.00%  16 / 16 packs repacked
+rebuilding index
+[0:00] 100.00%  28 / 28 indexes processed
+[0:00] 100.00%  10 / 10 old indexes deleted
+removing 16 old packs
+[0:00] 100.00%  16 / 16 files deleted
+done
+2026/10/04 02:00:16 profile 'default': finished 'forget'
+2026/10/11 02:00:04 profile 'default': initializing repository (if not existing)
+2026/10/11 02:00:04 command environment: reusing previous
+2026/10/11 02:00:04 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/10/11 02:00:04 profile 'default': starting 'forget'
+2026/10/11 02:00:04 command environment: reusing previous
+2026/10/11 02:00:04 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 20 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest monthly snapshot  /Users/kei  132.735 GiB
+9ed406b8  2026-08-23 00:00:01  keios                   weekly snapshot          /Users/kei  133.324 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   weekly snapshot          /Users/kei  133.429 GiB
+                                                       monthly snapshot
+31612c12  2026-09-06 00:00:06  keios                   weekly snapshot          /Users/kei  133.631 GiB
+3bb08610  2026-09-13 00:00:02  keios                   weekly snapshot          /Users/kei  139.089 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   weekly snapshot          /Users/kei  139.164 GiB
+21f2470a  2026-09-26 00:00:05  keios                   daily snapshot           /Users/kei  139.488 GiB
+38151ab8  2026-09-27 00:00:01  keios                   daily snapshot           /Users/kei  139.492 GiB
+                                                       weekly snapshot
+80513517  2026-09-28 00:00:01  keios                   daily snapshot           /Users/kei  140.822 GiB
+4ec5f143  2026-09-29 00:00:05  keios                   daily snapshot           /Users/kei  141.090 GiB
+785c1e15  2026-09-30 00:00:02  keios                   daily snapshot           /Users/kei  140.258 GiB
+                                                       monthly snapshot
+51090113  2026-10-01 00:00:01  keios                   daily snapshot           /Users/kei  140.570 GiB
+5a477f35  2026-10-02 00:00:01  keios                   daily snapshot           /Users/kei  140.627 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   daily snapshot           /Users/kei  141.389 GiB
+                                                       weekly snapshot
+2bc3645d  2026-10-06 00:00:01  keios                   daily snapshot           /Users/kei  141.430 GiB
+98d1dab0  2026-10-07 00:00:05  keios                   daily snapshot           /Users/kei  141.671 GiB
+3efa0205  2026-10-08 00:00:01  keios                   daily snapshot           /Users/kei  141.691 GiB
+988463ab  2026-10-09 00:00:01  keios                   daily snapshot           /Users/kei  141.742 GiB
+da485c56  2026-10-10 00:00:06  keios                   daily snapshot           /Users/kei  141.793 GiB
+26b9f8e2  2026-10-11 00:00:02  keios                   daily snapshot           /Users/kei  141.788 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+20 snapshots
+
+remove 5 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+400e35fa  2026-09-19 00:00:01  keios                   /Users/kei  139.157 GiB
+f2d0ead2  2026-09-22 00:00:01  keios                   /Users/kei  138.835 GiB
+7d7863dc  2026-09-23 00:00:01  keios                   /Users/kei  138.872 GiB
+95f611e1  2026-09-24 00:00:01  keios                   /Users/kei  139.090 GiB
+5c260fe3  2026-09-25 00:00:01  keios                   /Users/kei  139.258 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+5 snapshots
+
+[0:00] 100.00%  5 / 5 files deleted
+5 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 20 snapshots
+[0:07] 100.00%  20 / 20 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  5773 / 5773 packs processed
+
+used:            1013619 blobs / 90.889 GiB
+unused:            41210 blobs / 3.138 GiB
+total:           1054829 blobs / 94.027 GiB
+unused size: 3.34% of total size
+
+to repack:         81653 blobs / 58.468 MiB
+this removes:        862 blobs / 1.884 MiB
+to delete:             0 blobs / 0 B
+total prune:         862 blobs / 1.884 MiB
+remaining:       1053967 blobs / 94.025 GiB
+unused size after prune: 3.136 GiB (3.34% of remaining size)
+
+totally used packs:       5381
+partly used packs:         392
+unused packs:                0
+
+to keep:            5768 packs
+to repack:             5 packs
+to delete:             0 packs
+repacking packs
+[0:02] 100.00%  5 / 5 packs repacked
+rebuilding index
+[0:00] 100.00%  29 / 29 indexes processed
+[0:00] 100.00%  10 / 10 old indexes deleted
+removing 5 old packs
+[0:00] 100.00%  5 / 5 files deleted
+done
+2026/10/11 02:00:19 profile 'default': finished 'forget'
+2026/10/18 02:00:05 profile 'default': initializing repository (if not existing)
+2026/10/18 02:00:05 command environment: reusing previous
+2026/10/18 02:00:05 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/10/18 02:00:05 profile 'default': starting 'forget'
+2026/10/18 02:00:05 command environment: reusing previous
+2026/10/18 02:00:05 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 21 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest monthly snapshot  /Users/kei  132.735 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   weekly snapshot          /Users/kei  133.429 GiB
+                                                       monthly snapshot
+31612c12  2026-09-06 00:00:06  keios                   weekly snapshot          /Users/kei  133.631 GiB
+3bb08610  2026-09-13 00:00:02  keios                   weekly snapshot          /Users/kei  139.089 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   weekly snapshot          /Users/kei  139.164 GiB
+38151ab8  2026-09-27 00:00:01  keios                   weekly snapshot          /Users/kei  139.492 GiB
+785c1e15  2026-09-30 00:00:02  keios                   monthly snapshot         /Users/kei  140.258 GiB
+5a477f35  2026-10-02 00:00:01  keios                   daily snapshot           /Users/kei  140.627 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   daily snapshot           /Users/kei  141.389 GiB
+                                                       weekly snapshot
+2bc3645d  2026-10-06 00:00:01  keios                   daily snapshot           /Users/kei  141.430 GiB
+98d1dab0  2026-10-07 00:00:05  keios                   daily snapshot           /Users/kei  141.671 GiB
+3efa0205  2026-10-08 00:00:01  keios                   daily snapshot           /Users/kei  141.691 GiB
+988463ab  2026-10-09 00:00:01  keios                   daily snapshot           /Users/kei  141.742 GiB
+da485c56  2026-10-10 00:00:06  keios                   daily snapshot           /Users/kei  141.793 GiB
+26b9f8e2  2026-10-11 00:00:02  keios                   daily snapshot           /Users/kei  141.788 GiB
+                                                       weekly snapshot
+ef0979ef  2026-10-12 00:00:02  keios                   daily snapshot           /Users/kei  141.795 GiB
+ef3aa535  2026-10-13 00:00:22  keios                   daily snapshot           /Users/kei  142.083 GiB
+b7dcb214  2026-10-14 00:00:03  keios                   daily snapshot           /Users/kei  142.446 GiB
+deef1f2b  2026-10-15 00:00:01  keios                   daily snapshot           /Users/kei  143.802 GiB
+0f7137bc  2026-10-17 00:00:03  keios                   daily snapshot           /Users/kei  144.151 GiB
+783b0ea2  2026-10-18 00:00:05  keios                   daily snapshot           /Users/kei  144.765 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+21 snapshots
+
+remove 5 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+9ed406b8  2026-08-23 00:00:01  keios                   /Users/kei  133.324 GiB
+21f2470a  2026-09-26 00:00:05  keios                   /Users/kei  139.488 GiB
+80513517  2026-09-28 00:00:01  keios                   /Users/kei  140.822 GiB
+4ec5f143  2026-09-29 00:00:05  keios                   /Users/kei  141.090 GiB
+51090113  2026-10-01 00:00:01  keios                   /Users/kei  140.570 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+5 snapshots
+
+[0:00] 100.00%  5 / 5 files deleted
+5 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 21 snapshots
+[0:03] 100.00%  21 / 21 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  5890 / 5890 packs processed
+
+used:            1058175 blobs / 92.450 GiB
+unused:            44115 blobs / 3.353 GiB
+total:           1102290 blobs / 95.803 GiB
+unused size: 3.50% of total size
+
+to repack:        101182 blobs / 144.632 MiB
+this removes:       1357 blobs / 1.780 MiB
+to delete:           584 blobs / 80.983 MiB
+total prune:        1941 blobs / 82.763 MiB
+remaining:       1100349 blobs / 95.723 GiB
+unused size after prune: 3.272 GiB (3.42% of remaining size)
+
+totally used packs:       5463
+partly used packs:         422
+unused packs:                5
+
+to keep:            5860 packs
+to repack:            25 packs
+to delete:             5 packs
+repacking packs
+[0:05] 100.00%  25 / 25 packs repacked
+rebuilding index
+[0:00] 100.00%  30 / 30 indexes processed
+[0:00] 100.00%  12 / 12 old indexes deleted
+removing 30 old packs
+[0:00] 100.00%  30 / 30 files deleted
+done
+2026/10/18 02:00:18 profile 'default': finished 'forget'
+2026/10/25 02:00:05 profile 'default': initializing repository (if not existing)
+2026/10/25 02:00:05 command environment: reusing previous
+2026/10/25 02:00:05 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/10/25 02:00:05 profile 'default': starting 'forget'
+2026/10/25 02:00:05 command environment: reusing previous
+2026/10/25 02:00:05 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 22 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest monthly snapshot  /Users/kei  132.735 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   monthly snapshot         /Users/kei  133.429 GiB
+31612c12  2026-09-06 00:00:06  keios                   weekly snapshot          /Users/kei  133.631 GiB
+3bb08610  2026-09-13 00:00:02  keios                   weekly snapshot          /Users/kei  139.089 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   weekly snapshot          /Users/kei  139.164 GiB
+38151ab8  2026-09-27 00:00:01  keios                   weekly snapshot          /Users/kei  139.492 GiB
+785c1e15  2026-09-30 00:00:02  keios                   monthly snapshot         /Users/kei  140.258 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   weekly snapshot          /Users/kei  141.389 GiB
+26b9f8e2  2026-10-11 00:00:02  keios                   daily snapshot           /Users/kei  141.788 GiB
+                                                       weekly snapshot
+ef0979ef  2026-10-12 00:00:02  keios                   daily snapshot           /Users/kei  141.795 GiB
+ef3aa535  2026-10-13 00:00:22  keios                   daily snapshot           /Users/kei  142.083 GiB
+b7dcb214  2026-10-14 00:00:03  keios                   daily snapshot           /Users/kei  142.446 GiB
+deef1f2b  2026-10-15 00:00:01  keios                   daily snapshot           /Users/kei  143.802 GiB
+0f7137bc  2026-10-17 00:00:03  keios                   daily snapshot           /Users/kei  144.151 GiB
+783b0ea2  2026-10-18 00:00:05  keios                   daily snapshot           /Users/kei  144.765 GiB
+                                                       weekly snapshot
+4b52291e  2026-10-19 00:00:02  keios                   daily snapshot           /Users/kei  145.094 GiB
+efbfe475  2026-10-20 00:00:01  keios                   daily snapshot           /Users/kei  145.044 GiB
+ac7d2a16  2026-10-21 00:00:01  keios                   daily snapshot           /Users/kei  145.085 GiB
+0be155a0  2026-10-22 00:00:01  keios                   daily snapshot           /Users/kei  146.089 GiB
+7ac21075  2026-10-23 00:00:35  keios                   daily snapshot           /Users/kei  146.267 GiB
+ceef5da6  2026-10-24 00:00:01  keios                   daily snapshot           /Users/kei  146.296 GiB
+6f4fdb16  2026-10-25 00:00:01  keios                   daily snapshot           /Users/kei  147.067 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+22 snapshots
+
+remove 6 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+5a477f35  2026-10-02 00:00:01  keios                   /Users/kei  140.627 GiB
+2bc3645d  2026-10-06 00:00:01  keios                   /Users/kei  141.430 GiB
+98d1dab0  2026-10-07 00:00:05  keios                   /Users/kei  141.671 GiB
+3efa0205  2026-10-08 00:00:01  keios                   /Users/kei  141.691 GiB
+988463ab  2026-10-09 00:00:01  keios                   /Users/kei  141.742 GiB
+da485c56  2026-10-10 00:00:06  keios                   /Users/kei  141.793 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+6 snapshots
+
+[0:00] 100.00%  6 / 6 files deleted
+6 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 22 snapshots
+[0:04] 100.00%  22 / 22 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  5994 / 5994 packs processed
+
+used:            1093214 blobs / 94.260 GiB
+unused:            43702 blobs / 3.343 GiB
+total:           1136916 blobs / 97.603 GiB
+unused size: 3.42% of total size
+
+to repack:        115460 blobs / 132.303 MiB
+this removes:        745 blobs / 1.489 MiB
+to delete:             0 blobs / 0 B
+total prune:         745 blobs / 1.489 MiB
+remaining:       1136171 blobs / 97.602 GiB
+unused size after prune: 3.341 GiB (3.42% of remaining size)
+
+totally used packs:       5555
+partly used packs:         439
+unused packs:                0
+
+to keep:            5977 packs
+to repack:            17 packs
+to delete:             0 packs
+repacking packs
+[0:04] 100.00%  17 / 17 packs repacked
+rebuilding index
+[0:00] 100.00%  30 / 30 indexes processed
+[0:00] 100.00%  11 / 11 old indexes deleted
+removing 17 old packs
+[0:00] 100.00%  17 / 17 files deleted
+done
+2026/10/25 02:00:17 profile 'default': finished 'forget'
+2026/11/01 02:00:02 profile 'default': initializing repository (if not existing)
+2026/11/01 02:00:02 command environment: reusing previous
+2026/11/01 02:00:02 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/11/01 02:00:02 profile 'default': starting 'forget'
+2026/11/01 02:00:02 command environment: reusing previous
+2026/11/01 02:00:02 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 23 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest monthly snapshot  /Users/kei  132.735 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   monthly snapshot         /Users/kei  133.429 GiB
+3bb08610  2026-09-13 00:00:02  keios                   weekly snapshot          /Users/kei  139.089 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   weekly snapshot          /Users/kei  139.164 GiB
+38151ab8  2026-09-27 00:00:01  keios                   weekly snapshot          /Users/kei  139.492 GiB
+785c1e15  2026-09-30 00:00:02  keios                   monthly snapshot         /Users/kei  140.258 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   weekly snapshot          /Users/kei  141.389 GiB
+26b9f8e2  2026-10-11 00:00:02  keios                   weekly snapshot          /Users/kei  141.788 GiB
+783b0ea2  2026-10-18 00:00:05  keios                   weekly snapshot          /Users/kei  144.765 GiB
+4b52291e  2026-10-19 00:00:02  keios                   daily snapshot           /Users/kei  145.094 GiB
+efbfe475  2026-10-20 00:00:01  keios                   daily snapshot           /Users/kei  145.044 GiB
+ac7d2a16  2026-10-21 00:00:01  keios                   daily snapshot           /Users/kei  145.085 GiB
+0be155a0  2026-10-22 00:00:01  keios                   daily snapshot           /Users/kei  146.089 GiB
+7ac21075  2026-10-23 00:00:35  keios                   daily snapshot           /Users/kei  146.267 GiB
+ceef5da6  2026-10-24 00:00:01  keios                   daily snapshot           /Users/kei  146.296 GiB
+6f4fdb16  2026-10-25 00:00:01  keios                   daily snapshot           /Users/kei  147.067 GiB
+                                                       weekly snapshot
+993de639  2026-10-26 00:00:02  keios                   daily snapshot           /Users/kei  146.963 GiB
+58da9812  2026-10-27 00:00:04  keios                   daily snapshot           /Users/kei  146.998 GiB
+c501292e  2026-10-28 00:00:03  keios                   daily snapshot           /Users/kei  147.273 GiB
+14e726be  2026-10-29 00:00:01  keios                   daily snapshot           /Users/kei  147.281 GiB
+909bfba0  2026-10-30 00:00:04  keios                   daily snapshot           /Users/kei  147.292 GiB
+ac2834a5  2026-10-31 00:00:01  keios                   daily snapshot           /Users/kei  147.314 GiB
+                                                       monthly snapshot
+3ddfd227  2026-11-01 00:00:01  keios                   daily snapshot           /Users/kei  147.315 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+23 snapshots
+
+remove 6 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+31612c12  2026-09-06 00:00:06  keios                   /Users/kei  133.631 GiB
+ef0979ef  2026-10-12 00:00:02  keios                   /Users/kei  141.795 GiB
+ef3aa535  2026-10-13 00:00:22  keios                   /Users/kei  142.083 GiB
+b7dcb214  2026-10-14 00:00:03  keios                   /Users/kei  142.446 GiB
+deef1f2b  2026-10-15 00:00:01  keios                   /Users/kei  143.802 GiB
+0f7137bc  2026-10-17 00:00:03  keios                   /Users/kei  144.151 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+6 snapshots
+
+[0:00] 100.00%  6 / 6 files deleted
+6 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 23 snapshots
+[0:04] 100.00%  23 / 23 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  6042 / 6042 packs processed
+
+used:            1104470 blobs / 94.704 GiB
+unused:            47261 blobs / 3.606 GiB
+total:           1151731 blobs / 98.310 GiB
+unused size: 3.67% of total size
+
+to repack:        121448 blobs / 229.011 MiB
+this removes:       2093 blobs / 2.665 MiB
+to delete:            52 blobs / 16.029 MiB
+total prune:        2145 blobs / 18.695 MiB
+remaining:       1149586 blobs / 98.292 GiB
+unused size after prune: 3.588 GiB (3.65% of remaining size)
+
+totally used packs:       5550
+partly used packs:         491
+unused packs:                1
+
+to keep:            6014 packs
+to repack:            27 packs
+to delete:             1 packs
+repacking packs
+[0:05] 100.00%  27 / 27 packs repacked
+rebuilding index
+[0:00] 100.00%  32 / 32 indexes processed
+[0:00] 100.00%  12 / 12 old indexes deleted
+removing 28 old packs
+[0:00] 100.00%  28 / 28 files deleted
+done
+2026/11/01 02:00:17 profile 'default': finished 'forget'
+2026/11/08 02:00:01 profile 'default': initializing repository (if not existing)
+2026/11/08 02:00:01 command environment: reusing previous
+2026/11/08 02:00:01 starting command: /opt/homebrew/bin/restic init --password-file=/Users/kei/.config/restic/password --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+2026/11/08 02:00:02 profile 'default': starting 'forget'
+2026/11/08 02:00:02 command environment: reusing previous
+2026/11/08 02:00:02 starting command: /opt/homebrew/bin/restic forget --keep-daily=14 --keep-monthly=12 --keep-weekly=8 --password-file=/Users/kei/.config/restic/password --prune --repo=local:/Volumes/KeiBackup/Restic --verbose=1
+Applying Policy: keep 14 daily, 8 weekly, 12 monthly snapshots
+snapshots for (host [keios], paths [/Users/kei]):
+keep 22 snapshots:
+ID        Time                 Host        Tags        Reasons                  Paths       Size
+-------------------------------------------------------------------------------------------------------
+a2654587  2026-08-19 16:57:55  keios                   oldest monthly snapshot  /Users/kei  132.735 GiB
+ec7c3810  2026-08-30 00:00:01  keios                   monthly snapshot         /Users/kei  133.429 GiB
+ba7ab2ca  2026-09-20 00:00:00  keios                   weekly snapshot          /Users/kei  139.164 GiB
+38151ab8  2026-09-27 00:00:01  keios                   weekly snapshot          /Users/kei  139.492 GiB
+785c1e15  2026-09-30 00:00:02  keios                   monthly snapshot         /Users/kei  140.258 GiB
+f0ea2ee4  2026-10-04 00:00:00  keios                   weekly snapshot          /Users/kei  141.389 GiB
+26b9f8e2  2026-10-11 00:00:02  keios                   weekly snapshot          /Users/kei  141.788 GiB
+783b0ea2  2026-10-18 00:00:05  keios                   weekly snapshot          /Users/kei  144.765 GiB
+ceef5da6  2026-10-24 00:00:01  keios                   daily snapshot           /Users/kei  146.296 GiB
+6f4fdb16  2026-10-25 00:00:01  keios                   daily snapshot           /Users/kei  147.067 GiB
+                                                       weekly snapshot
+993de639  2026-10-26 00:00:02  keios                   daily snapshot           /Users/kei  146.963 GiB
+58da9812  2026-10-27 00:00:04  keios                   daily snapshot           /Users/kei  146.998 GiB
+c501292e  2026-10-28 00:00:03  keios                   daily snapshot           /Users/kei  147.273 GiB
+14e726be  2026-10-29 00:00:01  keios                   daily snapshot           /Users/kei  147.281 GiB
+909bfba0  2026-10-30 00:00:04  keios                   daily snapshot           /Users/kei  147.292 GiB
+ac2834a5  2026-10-31 00:00:01  keios                   daily snapshot           /Users/kei  147.314 GiB
+                                                       monthly snapshot
+3ddfd227  2026-11-01 00:00:01  keios                   daily snapshot           /Users/kei  147.315 GiB
+                                                       weekly snapshot
+9683186d  2026-11-02 00:00:03  keios                   daily snapshot           /Users/kei  147.400 GiB
+6295006b  2026-11-03 00:00:05  keios                   daily snapshot           /Users/kei  147.531 GiB
+95fd8380  2026-11-04 00:00:01  keios                   daily snapshot           /Users/kei  148.260 GiB
+cce0d49f  2026-11-05 00:00:05  keios                   daily snapshot           /Users/kei  148.340 GiB
+8bef7c67  2026-11-08 00:00:05  keios                   daily snapshot           /Users/kei  148.960 GiB
+                                                       weekly snapshot
+                                                       monthly snapshot
+-------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+22 snapshots
+
+remove 6 snapshots:
+ID        Time                 Host        Tags        Paths       Size
+------------------------------------------------------------------------------
+3bb08610  2026-09-13 00:00:02  keios                   /Users/kei  139.089 GiB
+4b52291e  2026-10-19 00:00:02  keios                   /Users/kei  145.094 GiB
+efbfe475  2026-10-20 00:00:01  keios                   /Users/kei  145.044 GiB
+ac7d2a16  2026-10-21 00:00:01  keios                   /Users/kei  145.085 GiB
+0be155a0  2026-10-22 00:00:01  keios                   /Users/kei  146.089 GiB
+7ac21075  2026-10-23 00:00:35  keios                   /Users/kei  146.267 GiB
+------------------------------------------------------------------------------
+Timestamps shown in local time
+6 snapshots
+
+[0:00] 100.00%  6 / 6 files deleted
+6 snapshots have been removed, running prune
+loading all snapshots...
+finding data that is still in use for 22 snapshots
+[0:08] 100.00%  22 / 22 snapshots
+searching used packs...
+collecting packs for deletion and repacking
+[0:00] 100.00%  6129 / 6129 packs processed
+
+used:            1114237 blobs / 95.997 GiB
+unused:            47714 blobs / 3.795 GiB
+total:           1161951 blobs / 99.793 GiB
+unused size: 3.80% of total size
+
+to repack:        120745 blobs / 130.408 MiB
+this removes:       1188 blobs / 1.799 MiB
+to delete:           162 blobs / 49.324 MiB
+total prune:        1350 blobs / 51.122 MiB
+remaining:       1160601 blobs / 99.743 GiB
+unused size after prune: 3.745 GiB (3.76% of remaining size)
+
+totally used packs:       5597
+partly used packs:         529
+unused packs:                3
+
+to keep:            6110 packs
+to repack:            16 packs
+to delete:             3 packs
+repacking packs
+[0:05] 100.00%  16 / 16 packs repacked
+rebuilding index
+[0:00] 100.00%  30 / 30 indexes processed
+[0:00] 100.00%  12 / 12 old indexes deleted
+removing 19 old packs
+[0:00] 100.00%  19 / 19 files deleted
+done
+2026/11/08 02:00:19 profile 'default': finished 'forget'

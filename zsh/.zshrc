@@ -140,3 +140,6 @@ function command_not_found_handler() {
   afplay ~/Documents/Faah/Faah.mp3&echo "zsh: command not found: $1"&
   return 127;
 }
+
+# stop Zsh from beeping during tab completion
+unsetopt LIST_BEEP

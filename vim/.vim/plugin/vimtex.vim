@@ -1,3 +1,7 @@
+" This enables Vim's and neovim's syntax-related features. Without this, some
+" VimTeX features will not work (see ":help vimtex-requirements" for more
+" info).
+syntax enable
 " This is necessary for VimTeX to load properly. The "indent" is optional.
 " Note that most plugin managers will do this automatically.
 filetype plugin indent on
@@ -20,7 +24,9 @@ filetype plugin indent on
 " viewer method:
 " let g:vimtex_view_method = 'zathura'
 " let g:vimtex_view_method = 'zathura_simple'
+let g:vimtex_view_use_temp_files = v:true
 let g:vimtex_view_method = 'sioyek'
+let g:vimtex_callback_progpath = '/opt/homebrew/bin/vim'
 let g:vimtex_view_sioyek_exe = '/Applications/sioyek.app/Contents/MacOS/sioyek'
 let g:vimtex_view_sioyek_options = '--reuse-window'
 
@@ -57,7 +63,7 @@ let g:vimtex_toc_config_matchers = {
 "   call self.xwin_send_keys('R')
 " endfunction
 
-if empty(v:servername) && exists('*remote_startserver')
+if empty(v:servername) && (exists('*remote_startserver') || has('clientserver'))
   call remote_startserver('VIM')
 endif
 
@@ -161,6 +167,7 @@ let g:vimtex_syntax_custom_cmds = [
     \ {'name': 'ds', 'cmdre': 'ds>', 'mathmode': 1, 'concealchar': '𝒟'},
     \ {'name': 'ws', 'cmdre': 'ws>', 'mathmode': 1, 'concealchar': '𝒲'},
     \ {'name': 'lesssim', 'cmdre': 'lesssim>', 'mathmode': 1, 'concealchar': '≲'},
+    \ {'name': 'rightharpoonup', 'cmdre': 'rightharpoonup>', 'mathmode': 1, 'concealchar': '⇀'},
     \]
 
 " \ {'name': 'ket',
@@ -196,14 +203,14 @@ let g:vimtex_syntax_custom_cmds_with_concealed_delims = [
     \  'cchar_close': '‖'},
     \ {'name': 'sem',
     \  'mathmode': 1,
-    \  'cchar_open': '〚',
-    \  'cchar_close': '〛'},
+    \  'cchar_open': '⟦',
+    \  'cchar_close': '⟧'},
     \ {'name': 'sembound',
     \  'nargs': 2,
     \  'mathmode': 1,
-    \  'cchar_open': '〚',
+    \  'cchar_open': '⟦',
     \  'cchar_mid': '|',
-    \  'cchar_close': '〛'},
+    \  'cchar_close': '⟧'},
     \ {'name': 'dsem',
     \  'nargs': 1,
     \  'mathmode': 1,

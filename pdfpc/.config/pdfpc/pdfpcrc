@@ -1,0 +1,6 @@
+# Presenter layout: make room for the beamer notes.
+# Current slide: share of the presenter screen's width (default 60).
+option current-size 40
+# Next slide: share of the right column's height (default 70);
+# the notes get the rest.
+option next-height 35

@@ -95,10 +95,10 @@ Plug 'majutsushi/tagbar'
 Plug 'tpope/vim-commentary'
 Plug 'xolox/vim-misc'
 Plug 'xolox/vim-notes'
-Plug 'xolox/vim-session'
+" Plug 'xolox/vim-session'
     " vim-session don't ask when going on blank vim
-    let g:session_autoload = 'no'
-    let g:session_autosave = 'no'
+    " let g:session_autoload = 'no'
+    " let g:session_autosave = 'no'
 Plug 'tpope/vim-obsession'
 " Plug 'itchyny/calendar.vim'
 "     " get google stuff
@@ -109,14 +109,6 @@ Plug 'dkarter/bullets.vim'
 " Plug 'xuhdev/vim-latex-live-preview', { 'for': 'tex' }
 " Plug 'vim-latex/vim-latex'
 Plug 'lervag/vimtex'
-    " This enables Vim's and neovim's syntax-related features. Without this, some
-    " VimTeX features will not work (see ":help vimtex-requirements" for more
-    " info).
-    syntax enable
-    if empty(v:servername) && exists('*remote_startserver')
-      call remote_startserver('VIM')
-    endif
-    let g:vimtex_view_use_temp_files = v:true
 " Plug 'dhruvasagar/vim-table-mode'
 " Plug 'Chiel92/vim-autoformat' " This is done with ale
 " Plug 'ludovicchabant/vim-gutentags'
@@ -135,15 +127,16 @@ Plug 'ap/vim-css-color'
 " Plug 'mtdl9/vim-log-highlighting'
 " All of your Plugs must be added before the following line
 " AI assistant
-" Plug 'github/copilot.vim'
-Plug 'Exafunction/windsurf.vim', { 'branch': 'main' }
-    let g:codeium_no_map_tab = v:true
-    imap <script><silent><nowait><expr> <C-g> codeium#Accept()
-    imap <script><silent><nowait><expr> <C-h> codeium#AcceptNextWord()
-    imap <script><silent><nowait><expr> <C-j> codeium#AcceptNextLine()
-    imap <C-;>   <Cmd>call codeium#CycleCompletions(1)<CR>
-    imap <C-,>   <Cmd>call codeium#CycleCompletions(-1)<CR>
-    imap <C-x>   <Cmd>call codeium#Clear()<CR>
+Plug 'github/copilot.vim'
+" Plug 'Exafunction/windsurf.vim', { 'branch': 'main' }
+"     let g:codeium_no_map_tab = v:true
+"     imap <script><silent><nowait><expr> <C-g> codeium#Accept()
+"     imap <script><silent><nowait><expr> <C-h> codeium#AcceptNextWord()
+"     imap <script><silent><nowait><expr> <C-j> codeium#AcceptNextLine()
+"     imap <C-;>   <Cmd>call codeium#CycleCompletions(1)<CR>
+"     imap <C-,>   <Cmd>call codeium#CycleCompletions(-1)<CR>
+"     imap <C-x>   <Cmd>call codeium#Clear()<CR>
+" Plug 'ggml-org/llama.vim'
 Plug 'SirVer/ultisnips'
     let g:UltiSnipsExpandTrigger = "<tab>"
     let g:UltiSnipsJumpForwardTrigger = "<tab>"
@@ -216,7 +209,9 @@ set guioptions=
 set autochdir
 
 " Typeface
+let $PATH = substitute(system('bash -l -c "echo \$PATH"'), '\n$', '', '')
 if has('gui_running')
+  let $PATH = substitute(system('bash -l -c "echo \$PATH"'), '\n$', '', '')
   " set guifont=Menlo-Regular
   set guifont=MesloLGS-NF-Regular
   set encoding=utf-8

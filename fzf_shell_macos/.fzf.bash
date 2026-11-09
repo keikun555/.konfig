@@ -1,13 +1,7 @@
 # Setup fzf
 # ---------
-if [[ ! "$PATH" == */Users/kei/.fzf/bin* ]]; then
-  export PATH="${PATH:+${PATH}:}/Users/kei/.fzf/bin"
+if [[ ! "$PATH" == */Users/kei/.konfig/vim/.vim/plugged/fzf/bin* ]]; then
+  PATH="${PATH:+${PATH}:}/Users/kei/.konfig/vim/.vim/plugged/fzf/bin"
 fi
 
-# Auto-completion
-# ---------------
-[[ $- == *i* ]] && source "/Users/kei/.fzf/shell/completion.bash" 2> /dev/null
-
-# Key bindings
-# ------------
-source "/Users/kei/.fzf/shell/key-bindings.bash"
+eval "$(fzf --bash)"
