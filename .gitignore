@@ -15,3 +15,4 @@ yabai/.config/yabai/layout/*/**
 
 backup/backup/password
 backup/backup/local.resticprofile.default.backup.log
+backup/backup/local.resticprofile.default.forget.log
